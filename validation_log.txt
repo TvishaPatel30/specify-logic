@@ -1,0 +1,5 @@
+Supplied dataset: 16 rows checked; mismatches=0
+V01: expected=1 observed=1 PASS (normal valid input)
+V02: expected=REJECT: missing input observed=REJECT: missing input PASS
+V03: expected=REJECT: reset outside binary domain observed=REJECT: reset outside binary domain PASS
+Note: V02 and V03 are explicitly synthetic validation cases.
