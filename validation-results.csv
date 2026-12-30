@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+V01,"Normal valid input: reset=0, enable=1, input_a=1, input_b=1",1,1,PASS,validation_log.txt (V01)
+V02,Missing input: input_a omitted,REJECT: missing input,REJECT: missing input,PASS,validation_log.txt (V02)
+V03,Constraint violation: reset=2 (inputs must be binary),REJECT: reset outside binary domain,REJECT: reset outside binary domain,PASS,validation_log.txt (V03)
